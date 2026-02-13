@@ -2,6 +2,9 @@
 
 This guide provides step-by-step instructions for operating the waiter robot, including mapping, navigation, and table management.
 
+codes
+
+
 ---
 
 ## 2.2 Powering On the Robot
@@ -250,3 +253,4 @@ All safety features are automatically active when using the `nav2_with_ultrasoni
 - The robot's safety systems will automatically prevent collisions, but manual supervision is recommended.
 - Keep the map file and `tables.yaml` backed up to prevent data loss.
 - For best voice recognition results, speak clearly and minimize background noise.
+
